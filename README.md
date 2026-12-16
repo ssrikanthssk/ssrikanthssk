@@ -1,131 +1,181 @@
-![Srikanth S. — Software Developer | React, Python & Applied ML](profile-banner.png)
+<div align="center">
 
-<p align="center">
-  <strong>Web &amp; mobile development · Data analytics · Local AI</strong>
-</p>
+# 🚀 Srikanth S
 
-## 👋 About me
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D4AA&center=true&vCenter=true&width=600&lines=Software+Developer;AI+%2F+Machine+Learning+%7C+Data+Science;Web%2C+Mobile+and+Desktop+Apps;Turning+Data+into+Useful+Insights)](https://git.io/typing-svg)
 
-I’m a software developer from **Salem, Tamil Nadu**. At **Sazs Apps Pvt. Ltd.**, I built responsive websites and worked on React Native mobile features, React desktop applications, and REST API integrations.
+</div>
 
-- **Education** · B.E. in Computer Science and Engineering, Paavai College of Engineering, Namakkal
-- **Current focus** · Python analytics, applied machine learning, and offline voice assistants
-- **Open to** · Software development and applied AI/ML opportunities
+---
 
-### Current focus
+## 🎯 About Me
 
+💻 **Software Developer** with 1.5 years of experience in web, mobile and desktop applications  
+🎓 **B.E. in Computer Science and Engineering**, Paavai College of Engineering  
+🤖 Building projects in **Machine Learning**, **Deep Learning** and **local AI systems**  
+🔍 Open to **Software Development** and **Applied AI/ML** opportunities
+
+### 🔥 Current Focus
 ```python
-current_focus = {
-    "software": ["React", "React Native", "REST APIs"],
-    "data": ["Python", "SQL", "Streamlit"],
-    "applied_ml": ["OCT image classification", "EV energy prediction"],
-    "local_ai": ["Wake-word detection", "Offline LLM integration"],
+srikanth = {
+    "role": "Software Developer | AI/ML",
+    "building": ["ML Dashboards", "Deep Learning Models", "Web & Mobile Apps"],
+    "exploring": ["Ollama & Qwen", "Speech Recognition", "Wake-Word Detection"],
 }
 ```
 
-## 🛠️ Tech stack
+---
 
-<h3 align="center">Web &amp; Mobile</h3>
-<p align="center">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=111111" />
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react" />
-  <img alt="React Native" src="https://img.shields.io/badge/React_Native-244965?style=for-the-badge&amp;logo=react&amp;logoColor=white" />
-  <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=white" />
-</p>
+## 🛠️ Tech Arsenal
 
-<h3 align="center">Data &amp; Machine Learning</h3>
-<p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" />
-  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-493488?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" />
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-B93D26?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" />
-  <img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-E79325?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=111111" />
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-A93449?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" />
-</p>
+<div align="center">
 
-<h3 align="center">Backend, Databases &amp; Local AI</h3>
-<p align="center">
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-26728B?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" />
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-236348?style=for-the-badge&amp;logo=supabase&amp;logoColor=white" />
-  <img alt="Ollama" src="https://img.shields.io/badge/Ollama-242832?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-B03921?style=for-the-badge&amp;logo=git&amp;logoColor=white" />
-</p>
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-## 🚀 Featured projects
+### AI / ML &amp; Data Science
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+
+### Web &amp; Mobile
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### Databases &amp; Tools
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+</div>
+
+---
+
+## 🌟 Featured Projects
 
 <details>
-<summary><strong>Transport Booking</strong></summary>
+<summary><b>👁️ Retinal Disease Detection</b></summary>
 
-A booking calendar with separate admin and operator views, daily availability, and CSV export.
+```yaml
+Description: CNN that classifies retinal OCT images
+Tech Stack: Python | PyTorch | CNN | OCT Imaging
+```
+- Classifies images into CNV, DME, DRUSEN and NORMAL
+- 94.37% validation accuracy and 0.914 macro F1 on the best checkpoint
 
-**Stack:** React, Vite, Supabase  
-[View repository](https://github.com/ssrikanthssk/transport-booking)
+🔗 [View repository](https://github.com/ssrikanthssk/Retinal_Disease_Detection)
 
 </details>
 
 <details>
-<summary><strong>Retinal Disease Detection</strong></summary>
+<summary><b>⚡ EV Charging Demand Analysis</b></summary>
 
-A PyTorch CNN that classifies retinal OCT images into CNV, DME, DRUSEN, and NORMAL. The best checkpoint reached **94.37% validation accuracy** and **0.914 macro F1**.
+```yaml
+Description: Estimates charging energy and finds high-demand sessions
+Tech Stack: Python | Machine Learning | Streamlit
+```
+- Regression and classification models
+- Interactive dashboard for analysis and predictions
 
-**Stack:** Python, PyTorch, OCT imaging  
-[View repository](https://github.com/ssrikanthssk/Retinal_Disease_Detection)
-
-</details>
-
-<details>
-<summary><strong>Decoding E-Commerce Performance</strong></summary>
-
-An Olist analytics dashboard covering sales, customers, sellers, deliveries, and reviews.
-
-**Stack:** Python, MySQL, Streamlit  
-[View repository](https://github.com/ssrikanthssk/Decoding_E_Commerce_Performance)
+🔗 [View repository](https://github.com/ssrikanthssk/EV_Charging_Demand_Analysis)
 
 </details>
 
 <details>
-<summary><strong>EV Charging Demand Analysis</strong></summary>
+<summary><b>🛒 Cart2Insights: Decoding E-Commerce Performance</b></summary>
 
-Analyzes charging sessions and uses regression and classification to estimate energy use and label demand.
+```yaml
+Description: Analytics on the Olist e-commerce dataset
+Tech Stack: Python | MySQL | Pandas | Streamlit
+```
+- Analyzed 99,441 orders across sales, customers, sellers and delivery
+- Studied how delivery delays relate to review scores
 
-**Stack:** Python, machine learning, Streamlit  
-[View repository](https://github.com/ssrikanthssk/EV_Charging_Demand_Analysis)
-
-</details>
-
-<details>
-<summary><strong>Credit Portfolio Segmentation</strong></summary>
-
-Explores how credit portfolio records can be grouped for comparison and analysis.
-
-[View repository](https://github.com/ssrikanthssk/credit-portfolio-segmentation)
+🔗 [View repository](https://github.com/ssrikanthssk/Decoding_E_Commerce_Performance)
 
 </details>
 
 <details>
-<summary><strong>JARVIS Local Voice Assistant</strong></summary>
+<summary><b>🔐 Honey Password Authentication</b></summary>
 
-A Python voice assistant with wake-word detection, speech recognition, offline responses through Ollama and Qwen, and Windows commands.
-
-**Stack:** Python, openWakeWord, faster-whisper, Ollama
+```yaml
+Description: Extra security layer for online banking
+Tech Stack: Python | Flask | MySQL | AES
+```
+- Stores real and decoy passwords with AES encryption
+- Raises an alert when a decoy password is used
 
 </details>
 
-## 🧭 Professional journey
+<details>
+<summary><b>📧 Voice-Based Email for the Blind</b></summary>
 
-| Stage | Work |
-| :--- | :--- |
-| **Education** | B.E. in Computer Science and Engineering · Paavai College of Engineering |
-| **Nov 2024 – May 2026** | Software Developer · Sazs Apps Pvt. Ltd., Kovilpatti |
-| **Current focus** | Software development, Python analytics, and applied ML projects |
+```yaml
+Description: Helps blind users use email independently
+Tech Stack: Voice interface
+```
+- Access and use email by voice
 
-## 📈 GitHub activity
+</details>
 
-[View contribution activity](https://github.com/ssrikanthssk#js-contribution-activity) · [Browse all repositories](https://github.com/ssrikanthssk?tab=repositories)
+---
 
-## 🤝 Let’s connect
+## 💼 Professional Journey
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/srikanth-s-478251240"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-195F8F?style=for-the-badge" /></a>
-  <a href="mailto:Srikanthssk2003@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-A33932?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
-  <a href="https://github.com/ssrikanthssk"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
-</p>
+**Software Developer, Sazs Apps Pvt. Ltd., Kovilpatti** (Nov 2024 – May 2026)
+- Developed 6+ responsive websites using HTML, CSS, JavaScript and Bootstrap
+- Built React Native mobile features with SQL integration and maintained React desktop apps
+- Integrated REST APIs, improved UI/UX, fixed bugs and optimized performance
+
+---
+
+## 📜 Certifications
+
+- Linux (Red Hat), Naan Mudhalvan
+- Front End Development (HTML), Great Learning
+- Digital 101 Journey and 3D Printing, FutureSkills Prime
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ssrikanthssk&show_icons=true&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ssrikanthssk&layout=compact&theme=tokyonight"/>
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=ssrikanthssk&theme=tokyonight)](https://github.com/ssrikanthssk)
+
+</div>
+
+---
+
+## 📫 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srikanth-s-478251240)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Srikanthssk2003@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=vercel&logoColor=white)](https://srikanth-s.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ssrikanthssk)
+
+**📍 Salem, Tamil Nadu, India** · **Languages:** Tamil, English
+
+![Visitor Count](https://komarev.com/ghpvc/?username=ssrikanthssk&color=00D4AA&style=flat-square)
+
+</div>
